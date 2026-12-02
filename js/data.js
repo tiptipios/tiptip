@@ -9,6 +9,15 @@
 // ── GAME HACK DATA ──────────────────────────────────────────
 const data = [
     {
+        "title": "The Spike Cross",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/bd/ff/03bdff0f-b915-c3ff-c838-949a1a1eca14/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+        "description": "✅ Unlock All Characters & Skins 🔥\n✅ Custom Character Stat Buffs\n✅ Ball Skin Mod ✨\n✅ Map Mod ✨\n✅ Unlimited Effects\n✅ Unlock AI Skills\n✅ High Camera View\n✅ No Cooldown V2\n✅ My+, En+, Ball+ ⚠️",
+        "download_url": "https://www.mediafire.com/file/hk7st2cb2gc6f16/TSC%25E2%2580%25A2TipTip%25F0%259F%2590%25A7%25F0%259F%2590%25A7%25F0%259F%2590%25A7_8.4.108.ipa/file",
+        "version": "8.4.108",
+        "updated_at": "2026-12-02",
+        "size": "746.81 MB"
+    },
+    {
         "title": "Plants vs Zombie 2",
         "version": "13.6.1",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a9/3a/84/a93a84ba-0b13-bb39-92e3-a992928252d9/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/350x350bb.jpg",
@@ -68,7 +77,7 @@ const data = [
         "version": "8.4.2",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/5d/75/12/5d75120f-2cc5-b736-e6a9-40566e83661f/AppIcon-1x_U007emarketing-0-7-0-0-85-220-0.png/512x512bb.jpg",
         "description": "✅  No Ads\n✅ Tiền xu không giới hạn\n✅ Đá quý không giới hạn\n✅ Ngọc trai không giới hạn\n✅ Boost không giới hạn\n✅ Mở khóa Season Pass",
-        "download_url": "https://drive.google.com/file/d/1M_xZFnEF1zJ14XEwKvaUfQZmhrEOsoRW/view",
+        "download_url": "https://drive.google.com/file/d/1fi3xKhMlYRkmde6Qmf2QhG1oQfZKGzJt/view?usp=drivesdk",
         "updated_at": "2026-11-22",
         "size": "156.45 MB",
         "fake_downloads": 944571
@@ -119,15 +128,6 @@ const data = [
         "download_url": "https://drive.google.com/file/d/1ayPm_gyoFcA9rEzmGaXDRdkXPNG8Lk9g/view",
         "updated_at": "2026-11-22",
         "size": "126.89 MB"
-    },
-    {
-        "title": "The Spike Cross",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/bd/ff/03bdff0f-b915-c3ff-c838-949a1a1eca14/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-        "description": "✅ Unlock All Characters & Skins 🔥\n✅ Custom Character Stat Buffs\n✅ Ball Skin Mod ✨\n✅ Map Mod ✨\n✅ Unlimited Effects\n✅ Unlock AI Skills\n✅ High Camera View\n✅ No Cooldown V2\n✅ My+, En+, Ball+ ⚠️",
-        "download_url": "https://www.mediafire.com/file/4cfh4bdvh8tvweg/TSC%25E2%2580%25A2TipTip%25F0%259F%2590%25A7%25F0%259F%2590%25A7%25F0%259F%2590%25A7_8.3.103.ipa/file",
-        "version": "8.3.103",
-        "updated_at": "2026-11-12",
-        "size": "746.81 MB"
     },
     {
         "title": "Brain Puzzle 3",
