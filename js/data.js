@@ -9,6 +9,52 @@
 // ── GAME HACK DATA ──────────────────────────────────────────
 const data = [
     {
+        "title": "Tap Tap Fish",
+        "version": "2.02.8",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0a/4e/a0/0a4ea0d2-a66f-d4ce-aa93-d40dda3f8458/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/350x350bb.jpg",
+        "description": "✅ Free Shop",
+        "download_url": "https://drive.google.com/file/d/1Pa62m4QAtX15Lb483OroBJj12snXXXbg/view",
+        "updated_at": "2026-12-03",
+        "size": "585.39 MB"
+    },
+    {
+        "title": "Hungry Shark Evolution",
+        "version": "14.7.1",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/4b/ff/784bffc0-fd69-bf5f-d467-c79c4709aaff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
+        "description": "✅  No Ads\n✅  Vô hạn tiền\n✅  Bất tử\n✅  Boost Không giới hạn",
+        "download_url": "https://drive.google.com/file/d/1pxtQOlbDcIpGun9wWh_T3d9XBoijZFpf/view",
+        "updated_at": "2026-12-02",
+        "size": "213.46 MB"
+    },
+    {
+        "title": "Alien Shooter",
+        "version": "5.22.8",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/f9/5c/a1f95cb3-8e95-4ec2-2d0c-4facce2e8eaa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+        "description": "✅  Bất tử\n✅  Đạn luôn max\n✅  One hit\n✅  No ads\n✅  Không cần năng lượng\n✅ Tiến hóa đá\n✅ Tàu không giới hạn\n✅ Vé máy bay phụ\n✅ Điểm kết thúc\n✅ Điểm công nghệ\n✅ Overload Ball\n✅ Ma trận Max\n✅ Vàng hồi sinh\n✅ Hồi sinh không giới hạn\n✅ Campain Revive Chi phí vàng - Kiếm bằng vàng\n✅ Đá quý hồi sinh - Kiếm bằng đá quý\n✅ Vàng chi phí hồi sinh vô tận - Kiếm bằng vàng\n✅ Chi phí nâng cấp tài năng - kiếm được bằng vàng\n✅ Battle Pass Premium\n✅ BP Premium & miễn phí\n✅ BP Premium & miễn phí Phần thưởng không giới hạn\n✅ Booster không giới hạn\n✅ Tất cả các mặt hàng sở hữu Chrono\n✅ Chrono Refresh [ Tắt sau khi nhận ]\n✅ Trang phục đã được mở khóa",
+        "download_url": "https://drive.google.com/file/d/1pFle_K4q03xDMnNXakXZMXZoHhiRs346/view",
+        "updated_at": "2026-12-02",
+        "size": "297.13 MB"
+    },
+    {
+        "title": "Bowmasters",
+        "version": "12.0.3",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/a2/eb/bda2ebb7-4938-704f-daa8-8356837ea871/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/350x350bb.jpg",
+        "description": "✅  No Ads ( unlock chức năng vip )\n✅  Aim line\n✅  Mở khóa Season Pass\n✅  Vô hạn vàng \n✅  Vô hạn Kim cương \n✅  Vô hạn Tickets\n✅  Mở khóa All nhân vật ",
+        "download_url": "https://drive.google.com/file/d/1IKwsSuHmwbIoCg4c_zqFlmpyHdZvbG1i/view",
+        "updated_at": "2026-12-02",
+        "size": "234.19 MB"
+    },
+    {
+        "title": "Subway Surf",
+        "version": "3.72.10",
+        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/b6/e0/a8b6e04c-f6f4-d418-2e8d-1bdb519f510b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
+        "description": "✅ Free Shop ( tài nguyên ) \n✅ Free Shop ( tiền mặt )\n✅ Vô hạn tiền tệ\n✅ Đóng băng tiền tệ\n✅ Mở khóa trang phục,ván\n✅ Chạy xuyên vật thể\n✅ Nhảy mất kiểm soát\n✅ Bất tử\n✅ không vấp\n✅ Bay phản lực vô hạn\n✅ Thay đổi làn tức thời\n✅ Cam theo sau\n✅ Sức mạnh vô hạn\n✅ Hồi sinh Free",
+        "download_url": "https://drive.google.com/file/d/174XsM4nSaJBP0u5iU38tFZg7ONbsS1V-/view",
+        "updated_at": "2026-12-02",
+        "size": "231.32 MB",
+        "fake_downloads": 964571
+    },
+    {
         "title": "The Spike Cross",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/03/bd/ff/03bdff0f-b915-c3ff-c838-949a1a1eca14/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
         "description": "✅ Unlock All Characters & Skins 🔥\n✅ Custom Character Stat Buffs\n✅ Ball Skin Mod ✨\n✅ Map Mod ✨\n✅ Unlimited Effects\n✅ Unlock AI Skills\n✅ High Camera View\n✅ No Cooldown V2\n✅ My+, En+, Ball+ ⚠️",
@@ -102,25 +148,6 @@ const data = [
         "fake_downloads": 994571
     },
     {
-        "title": "Subway Surf",
-        "version": "3.71.10",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a8/b6/e0/a8b6e04c-f6f4-d418-2e8d-1bdb519f510b/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/100x100bb.jpg",
-        "description": "✅ Free Shop ( tài nguyên ) \n✅ Free Shop ( tiền mặt )\n✅ Vô hạn tiền tệ\n✅ Đóng băng tiền tệ\n✅ Mở khóa trang phục,ván\n✅ Chạy xuyên vật thể\n✅ Nhảy mất kiểm soát\n✅ Bất tử\n✅ không vấp\n✅ Bay phản lực vô hạn\n✅ Thay đổi làn tức thời\n✅ Cam theo sau\n✅ Sức mạnh vô hạn\n✅ Hồi sinh Free",
-        "download_url": "https://drive.google.com/file/d/1pbPbHhKlvAKWbWNx_ODgO5zce5u7RjHY/view",
-        "updated_at": "2026-11-22",
-        "size": "215.40 MB",
-        "fake_downloads": 964571
-    },
-    {
-        "title": "Bowmasters - Multiplayer",
-        "version": "11.7.5",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bd/a2/eb/bda2ebb7-4938-704f-daa8-8356837ea871/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/350x350bb.jpg",
-        "description": "✅  No Ads ( unlock chức năng vip )\n✅  Aim line\n✅  Mở khóa Season Pass\n✅  Vô hạn vàng \n✅  Vô hạn Kim cương \n✅  Vô hạn Tickets\n✅  Mở khóa All nhân vật ",
-        "download_url": "https://drive.google.com/file/d/1l4p7g919GTZMPn9oAPAlD5iXkAB1Niph/view",
-        "updated_at": "2026-11-22",
-        "size": "205.08 MB"
-    },
-    {
         "title": "Galaxy Defense",
         "version": "1.2.2",
         "image": "https://play-lh.googleusercontent.com/iMM8U6VUiwW4J1r6_oWMgkG_iK2Q_Xv5lUV8Y7Aq6aQWVXmnaToWmlxbzBsFe_XpPKY0=w480-h960-rw",
@@ -204,15 +231,6 @@ const data = [
         "size": "157.36 MB"
     },
     {
-        "title": "Galaxy Attack_ Alien Shooter",
-        "version": "5.22.2",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a1/f9/5c/a1f95cb3-8e95-4ec2-2d0c-4facce2e8eaa/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
-        "description": "✅  Bất tử\n✅  Đạn luôn max\n✅  One hit\n✅  No ads\n✅  Không cần năng lượng\n✅ Tiến hóa đá\n✅ Tàu không giới hạn\n✅ Vé máy bay phụ\n✅ Điểm kết thúc\n✅ Điểm công nghệ\n✅ Overload Ball\n✅ Ma trận Max\n✅ Vàng hồi sinh\n✅ Hồi sinh không giới hạn\n✅ Campain Revive Chi phí vàng - Kiếm bằng vàng\n✅ Đá quý hồi sinh - Kiếm bằng đá quý\n✅ Vàng chi phí hồi sinh vô tận - Kiếm bằng vàng\n✅ Chi phí nâng cấp tài năng - kiếm được bằng vàng\n✅ Battle Pass Premium\n✅ BP Premium & miễn phí\n✅ BP Premium & miễn phí Phần thưởng không giới hạn\n✅ Booster không giới hạn\n✅ Tất cả các mặt hàng sở hữu Chrono\n✅ Chrono Refresh [ Tắt sau khi nhận ]\n✅ Trang phục đã được mở khóa",
-        "download_url": "https://drive.google.com/file/d/1_Dd_EzKgN8lwQe-TZ0gESnMKPWgDoM8h/view",
-        "updated_at": "2026-11-05",
-        "size": "200.08 MB"
-    },
-    {
         "title": "TDS - Tower Destiny Survive",
         "version": "1.18.0",
         "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/4e/34/e4/4e34e459-3528-71dd-9128-92390875f643/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/350x350bb.jpg",
@@ -275,15 +293,6 @@ const data = [
         "download_url": "https://drive.google.com/file/d/1zKsys3r2rDe4IJptzqoN0DC-eYhssmcs/view",
         "updated_at": "2026-11-01",
         "size": "323.42 MB"
-    },
-    {
-        "title": "Hungry Shark Evolution",
-        "version": "14.6.0",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/78/4b/ff/784bffc0-fd69-bf5f-d467-c79c4709aaff/AppIcon-0-0-1x_U007emarketing-0-8-0-0-85-220.png/512x512bb.jpg",
-        "description": "✅  No Ads\n✅  Vô hạn tiền\n✅  Bất tử\n✅  Boost Không giới hạn",
-        "download_url": "https://drive.google.com/file/d/1KszpGHm0KU5QBPVugjjwQZli-h22I17n/view",
-        "updated_at": "2026-11-01",
-        "size": "195.31 MB"
     },
     {
         "title": "Gtok ",
@@ -441,15 +450,6 @@ const data = [
         "updated_at": "2025-06-04",
         "size": "313.62 MB",
         "fake_downloads": 974571
-    },
-    {
-        "title": "Tap Tap Fish - AbyssRium",
-        "version": "1.84.0",
-        "image": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c1/b2/ae/c1b2aeea-e36a-46f3-6a83-91044c8421b8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/350x350bb.jpg",
-        "description": "✅ Đóng băng tài nguyên",
-        "download_url": "https://drive.google.com/file/d/1sl3SLL6JKHuUXBm9sTW-wH8g4atE5ith/view",
-        "updated_at": "2025-06-04",
-        "size": "437.39 MB"
     },
     {
         "title": "My Talking Tom Friend",
